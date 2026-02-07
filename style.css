@@ -1,0 +1,57 @@
+.navbar {
+    justify-content: center;
+    background-color: #9482c8;
+    padding: 10px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+.navbar-brand {
+    font-size: 24px;
+    color: rgb(124, 15, 84) !important;
+    text-decoration: none;
+}
+.navbar-brand {
+    font-size: 24px;
+    color: rgb(124, 15, 84) !important;
+    text-decoration: none;
+}
+.navbar-brand:hover {
+    color: rgb(203, 51, 51) !important;
+}
+/* Top Bar Styling */
+.top-bar {
+  display: flex;
+ 
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #dba02a; 
+  border-bottom: 1px solid #ddd;
+}
+
+.top-bar .logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-right: auto; /* लोगो को बाएं तरफ */
+}
+
+.top-bar input[type="text"] {
+  padding: 5px 20px;
+  border: 1px solid #1c859d;
+  border-radius: 4px;
+  margin: 0 20px;
+}
+
+.top-bar .country, .top-bar .user-options, .top-bar .orders, .top-bar .cart {
+  margin-right:200px; /* सब आइटम्स के बीच में स्पेस */
+}
+
+.top-bar .cart {
+  
+  justify-content: right;
+}
+.top-bar .update-location {
+    margin-right: 20px;
+    padding: 7px;
+    margin: 10px;
+
+}
